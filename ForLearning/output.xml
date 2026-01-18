@@ -1,202 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.3.2 (Python 3.13.2 on win32)" generated="2026-01-18T01:32:23.985013" rpa="false" schemaversion="5">
-<suite id="s1" name="Day3 Locators" source="D:\e-commerce-robot\ForLearning\day3_locators.robot">
-<test id="s1-t1" name="Login using ID locators" line="5">
+<robot generator="Robot 7.3.2 (Python 3.13.2 on win32)" generated="2026-01-19T00:24:31.666059" rpa="false" schemaversion="5">
+<suite id="s1" name="Day4 Waits" source="D:\e-commerce-robot\ForLearning\day4_waits.robot">
+<test id="s1-t1" name="Login with proper waits and assertions" line="5">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:24.202199" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<msg time="2026-01-19T00:24:31.838482" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
 <arg>https://www.saucedemo.com</arg>
 <arg>chrome</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-01-18T01:32:24.201975" elapsed="2.169072"/>
+<status status="PASS" start="2026-01-19T00:24:31.838027" elapsed="1.986789"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>5 seconds</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-01-19T00:24:33.825216" elapsed="0.000855"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:26.372142" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<msg time="2026-01-19T00:24:33.826585" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
 <arg>id=user-name</arg>
 <arg>standard_user</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-18T01:32:26.371633" elapsed="0.438111"/>
+<status status="PASS" start="2026-01-19T00:24:33.826306" elapsed="0.100181"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:26.811070" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
+<msg time="2026-01-19T00:24:33.927066" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
 <arg>id=password</arg>
 <arg>secret_sauce</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-18T01:32:26.810309" elapsed="0.220880"/>
+<status status="PASS" start="2026-01-19T00:24:33.926860" elapsed="0.058637"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:27.031698" level="INFO">Clicking button 'id=login-button'.</msg>
+<msg time="2026-01-19T00:24:33.985959" level="INFO">Clicking button 'id=login-button'.</msg>
 <arg>id=login-button</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-18T01:32:27.031500" elapsed="0.206866"/>
+<status status="PASS" start="2026-01-19T00:24:33.985789" elapsed="0.079416"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css=.inventory_list</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-19T00:24:34.065613" elapsed="0.019998"/>
 </kw>
 <kw name="Page Should Contain" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:27.295638" level="INFO">Current page contains text 'Products'.</msg>
+<msg time="2026-01-19T00:24:34.097453" level="INFO">Current page contains text 'Products'.</msg>
 <arg>Products</arg>
 <doc>Verifies that current page contains ``text``.</doc>
-<status status="PASS" start="2026-01-18T01:32:27.245260" elapsed="0.050482"/>
+<status status="PASS" start="2026-01-19T00:24:34.085884" elapsed="0.011657"/>
 </kw>
-<kw name="Close Browser" owner="SeleniumLibrary">
-<doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-01-18T01:32:27.296321" elapsed="2.211817"/>
-</kw>
-<status status="PASS" start="2026-01-18T01:32:24.201216" elapsed="5.308040"/>
-</test>
-<test id="s1-t2" name="Login using CSS selector" line="13">
-<kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:29.510638" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
-<arg>https://www.saucedemo.com</arg>
-<arg>chrome</arg>
-<doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-01-18T01:32:29.510399" elapsed="1.825122"/>
-</kw>
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:31.336121" level="INFO">Typing text 'standard_user' into text field 'css=input[data-test="username"]'.</msg>
-<arg>css=input[data-test="username"]</arg>
-<arg>standard_user</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-18T01:32:31.335896" elapsed="0.358399"/>
-</kw>
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:31.695424" level="INFO">Typing text 'secret_sauce' into text field 'css=input[data-test="password"]'.</msg>
-<arg>css=input[data-test="password"]</arg>
-<arg>secret_sauce</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-18T01:32:31.695151" elapsed="0.205245"/>
-</kw>
-<kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:31.900939" level="INFO">Clicking button 'css=input[data-test="login-button"]'.</msg>
-<arg>css=input[data-test="login-button"]</arg>
-<doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-18T01:32:31.900751" elapsed="0.195258"/>
-</kw>
-<kw name="Page Should Contain" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:32.147911" level="INFO">Current page contains text 'Products'.</msg>
-<arg>Products</arg>
-<doc>Verifies that current page contains ``text``.</doc>
-<status status="PASS" start="2026-01-18T01:32:32.106438" elapsed="0.041561"/>
-</kw>
-<kw name="Close Browser" owner="SeleniumLibrary">
-<doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-01-18T01:32:32.148237" elapsed="2.253433"/>
-</kw>
-<status status="PASS" start="2026-01-18T01:32:29.509863" elapsed="4.893572"/>
-</test>
-<test id="s1-t3" name="Valid user can login" line="21">
-<kw name="Open Login Page">
-<kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:34.405076" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
-<arg>https://www.saucedemo.com</arg>
-<arg>chrome</arg>
-<doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-01-18T01:32:34.404936" elapsed="2.125491"/>
-</kw>
-<kw name="Maximize Browser Window" owner="SeleniumLibrary">
-<doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2026-01-18T01:32:36.530624" elapsed="0.150790"/>
-</kw>
-<status status="PASS" start="2026-01-18T01:32:34.404621" elapsed="2.276956"/>
-</kw>
-<kw name="Login As Standard User">
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:36.684545" level="INFO">Typing text 'standard_user' into text field 'css=input[data-test="username"]'.</msg>
-<arg>css=input[data-test="username"]</arg>
-<arg>standard_user</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-18T01:32:36.684146" elapsed="0.501125"/>
-</kw>
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:37.186154" level="INFO">Typing text 'secret_sauce' into text field 'css=input[data-test="password"]'.</msg>
-<arg>css=input[data-test="password"]</arg>
-<arg>secret_sauce</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-18T01:32:37.185444" elapsed="0.290654"/>
-</kw>
-<kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:37.477095" level="INFO">Clicking button 'name=login-button'.</msg>
-<arg>name=login-button</arg>
-<doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-18T01:32:37.476455" elapsed="0.273491"/>
-</kw>
-<status status="PASS" start="2026-01-18T01:32:36.683494" elapsed="1.066586"/>
-</kw>
-<kw name="Verify Login Success">
-<kw name="Page Should Contain" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:37.802911" level="INFO">Current page contains text 'Products'.</msg>
-<arg>Products</arg>
-<doc>Verifies that current page contains ``text``.</doc>
-<status status="PASS" start="2026-01-18T01:32:37.750874" elapsed="0.052231"/>
-</kw>
-<status status="PASS" start="2026-01-18T01:32:37.750551" elapsed="0.052816"/>
-</kw>
-<kw name="Close Browser" owner="SeleniumLibrary">
-<doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-01-18T01:32:37.803792" elapsed="2.190125"/>
-</kw>
-<status status="PASS" start="2026-01-18T01:32:34.403972" elapsed="5.595189"/>
-</test>
-<test id="s1-t4" name="Invalid user cannot login" line="27">
-<kw name="Open Login Page">
-<kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:40.015222" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
-<arg>https://www.saucedemo.com</arg>
-<arg>chrome</arg>
-<doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-01-18T01:32:40.015020" elapsed="2.062160"/>
-</kw>
-<kw name="Maximize Browser Window" owner="SeleniumLibrary">
-<doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2026-01-18T01:32:42.077374" elapsed="0.304399"/>
-</kw>
-<status status="PASS" start="2026-01-18T01:32:40.014692" elapsed="2.367191"/>
-</kw>
-<kw name="Login As Wrong User">
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:42.384211" level="INFO">Typing text 'wrong_user' into text field 'css=input[data-test="username"]'.</msg>
-<arg>css=input[data-test="username"]</arg>
-<arg>wrong_user</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-18T01:32:42.383597" elapsed="0.481077"/>
-</kw>
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:42.865206" level="INFO">Typing text 'secret_sauce' into text field 'css=input[data-test="password"]'.</msg>
-<arg>css=input[data-test="password"]</arg>
-<arg>secret_sauce</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-18T01:32:42.864958" elapsed="0.465291"/>
-</kw>
-<kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:43.330982" level="INFO">Clicking button 'xpath=//form//input[@id='login-button']'.</msg>
-<arg>xpath=//form//input[@id='login-button']</arg>
-<doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-18T01:32:43.330592" elapsed="0.200387"/>
-</kw>
-<status status="PASS" start="2026-01-18T01:32:42.383160" elapsed="1.147928"/>
-</kw>
-<kw name="Verify Login Failed">
-<kw name="Page Should Contain" owner="SeleniumLibrary">
-<msg time="2026-01-18T01:32:43.566338" level="INFO">Current page contains text 'Epic sadface'.</msg>
+<kw name="Page Should Not Contain" owner="SeleniumLibrary">
+<msg time="2026-01-19T00:24:44.187037" level="INFO">Current page does not contain text 'Epic sadface'.</msg>
 <arg>Epic sadface</arg>
-<doc>Verifies that current page contains ``text``.</doc>
-<status status="PASS" start="2026-01-18T01:32:43.532250" elapsed="0.034182"/>
+<doc>Verifies the current page does not contain ``text``.</doc>
+<status status="PASS" start="2026-01-19T00:24:34.097830" elapsed="10.089278"/>
 </kw>
-<status status="PASS" start="2026-01-18T01:32:43.531900" elapsed="0.034617"/>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-01-19T00:24:44.192778" level="INFO">Current page contains element 'css=.inventory_list'.</msg>
+<arg>css=.inventory_list</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-01-19T00:24:44.187446" elapsed="0.005408"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-01-18T01:32:43.566883" elapsed="2.237864"/>
+<status status="PASS" start="2026-01-19T00:24:44.193163" elapsed="2.136406"/>
 </kw>
-<status status="PASS" start="2026-01-18T01:32:40.014134" elapsed="5.791721"/>
+<status status="PASS" start="2026-01-19T00:24:31.837168" elapsed="14.493092"/>
 </test>
-<status status="PASS" start="2026-01-18T01:32:23.986346" elapsed="21.821455"/>
+<status status="PASS" start="2026-01-19T00:24:31.667110" elapsed="14.664148"/>
 </suite>
 <statistics>
 <total>
-<stat pass="4" fail="0" skip="0">All Tests</stat>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
 </total>
 <tag>
 </tag>
 <suite>
-<stat name="Day3 Locators" id="s1" pass="4" fail="0" skip="0">Day3 Locators</stat>
+<stat name="Day4 Waits" id="s1" pass="1" fail="0" skip="0">Day4 Waits</stat>
 </suite>
 </statistics>
 <errors>
