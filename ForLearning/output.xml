@@ -1,69 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.3.2 (Python 3.13.2 on win32)" generated="2026-01-19T00:24:31.666059" rpa="false" schemaversion="5">
-<suite id="s1" name="Day4 Waits" source="D:\e-commerce-robot\ForLearning\day4_waits.robot">
-<test id="s1-t1" name="Login with proper waits and assertions" line="5">
+<robot generator="Robot 7.3.2 (Python 3.13.2 on win32)" generated="2026-01-19T00:35:53.654120" rpa="false" schemaversion="5">
+<suite id="s1" name="Day5 Variables" source="D:\e-commerce-robot\ForLearning\day5_variables.robot">
+<test id="s1-t1" name="Login With Valid User" line="11">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-01-19T00:24:31.838482" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
-<arg>https://www.saucedemo.com</arg>
-<arg>chrome</arg>
+<msg time="2026-01-19T00:35:53.833924" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-01-19T00:24:31.838027" elapsed="1.986789"/>
-</kw>
-<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
-<arg>5 seconds</arg>
-<doc>Sets the implicit wait value used by Selenium.</doc>
-<status status="PASS" start="2026-01-19T00:24:33.825216" elapsed="0.000855"/>
+<status status="PASS" start="2026-01-19T00:35:53.833461" elapsed="2.875181"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-19T00:24:33.826585" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<msg time="2026-01-19T00:35:56.709777" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
 <arg>id=user-name</arg>
-<arg>standard_user</arg>
+<arg>${USERNAME}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-19T00:24:33.826306" elapsed="0.100181"/>
+<status status="PASS" start="2026-01-19T00:35:56.709203" elapsed="0.127471"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-19T00:24:33.927066" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
+<msg time="2026-01-19T00:35:56.837787" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
 <arg>id=password</arg>
-<arg>secret_sauce</arg>
+<arg>${PASSWORD}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-19T00:24:33.926860" elapsed="0.058637"/>
+<status status="PASS" start="2026-01-19T00:35:56.837389" elapsed="0.057073"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-01-19T00:24:33.985959" level="INFO">Clicking button 'id=login-button'.</msg>
+<msg time="2026-01-19T00:35:56.894983" level="INFO">Clicking button 'id=login-button'.</msg>
 <arg>id=login-button</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-19T00:24:33.985789" elapsed="0.079416"/>
+<status status="PASS" start="2026-01-19T00:35:56.894797" elapsed="0.072463"/>
 </kw>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>css=.inventory_list</arg>
+<arg>10 seconds</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-01-19T00:24:34.065613" elapsed="0.019998"/>
-</kw>
-<kw name="Page Should Contain" owner="SeleniumLibrary">
-<msg time="2026-01-19T00:24:34.097453" level="INFO">Current page contains text 'Products'.</msg>
-<arg>Products</arg>
-<doc>Verifies that current page contains ``text``.</doc>
-<status status="PASS" start="2026-01-19T00:24:34.085884" elapsed="0.011657"/>
+<status status="PASS" start="2026-01-19T00:35:56.967662" elapsed="0.015530"/>
 </kw>
 <kw name="Page Should Not Contain" owner="SeleniumLibrary">
-<msg time="2026-01-19T00:24:44.187037" level="INFO">Current page does not contain text 'Epic sadface'.</msg>
+<msg time="2026-01-19T00:35:56.998323" level="INFO">Current page does not contain text 'Epic sadface'.</msg>
 <arg>Epic sadface</arg>
 <doc>Verifies the current page does not contain ``text``.</doc>
-<status status="PASS" start="2026-01-19T00:24:34.097830" elapsed="10.089278"/>
+<status status="PASS" start="2026-01-19T00:35:56.983613" elapsed="0.014823"/>
 </kw>
 <kw name="Page Should Contain Element" owner="SeleniumLibrary">
-<msg time="2026-01-19T00:24:44.192778" level="INFO">Current page contains element 'css=.inventory_list'.</msg>
+<msg time="2026-01-19T00:35:57.003139" level="INFO">Current page contains element 'css=.inventory_list'.</msg>
 <arg>css=.inventory_list</arg>
 <doc>Verifies that element ``locator`` is found on the current page.</doc>
-<status status="PASS" start="2026-01-19T00:24:44.187446" elapsed="0.005408"/>
+<status status="PASS" start="2026-01-19T00:35:56.998732" elapsed="0.004472"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-01-19T00:24:44.193163" elapsed="2.136406"/>
+<status status="PASS" start="2026-01-19T00:35:57.003490" elapsed="2.129209"/>
 </kw>
-<status status="PASS" start="2026-01-19T00:24:31.837168" elapsed="14.493092"/>
+<status status="PASS" start="2026-01-19T00:35:53.831984" elapsed="5.301168"/>
 </test>
-<status status="PASS" start="2026-01-19T00:24:31.667110" elapsed="14.664148"/>
+<status status="PASS" start="2026-01-19T00:35:53.655155" elapsed="5.479065"/>
 </suite>
 <statistics>
 <total>
@@ -72,7 +62,7 @@
 <tag>
 </tag>
 <suite>
-<stat name="Day4 Waits" id="s1" pass="1" fail="0" skip="0">Day4 Waits</stat>
+<stat name="Day5 Variables" id="s1" pass="1" fail="0" skip="0">Day5 Variables</stat>
 </suite>
 </statistics>
 <errors>
