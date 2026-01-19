@@ -6,12 +6,11 @@ Resource   ../resources/variables.robot
 *** Keywords ***
 Login With Credentials
     [Arguments]     ${username}     ${password}
-    Open Browser    ${URL}    ${BROWSER}
     Input Text      id=user-name    ${username}
     Input Text      id=password     ${password}
     Click Button    id=login-button
 
-Login Scenario
+Login Scenario 
     [Arguments]    ${username}    ${password}    ${expected_result}
     Login With Credentials    ${username}    ${password}
 
@@ -24,4 +23,4 @@ Login Scenario
     Run Keyword If    '${expected_result}' == 'error'
     ...    Wait Until Page Contains    Epic sadface    5s
 
-    Close Browser
+    # Close Browser (Only Login Scenario No Closing Browser)

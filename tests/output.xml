@@ -1,66 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.3.2 (Python 3.13.2 on win32)" generated="2026-01-19T02:49:18.549695" rpa="false" schemaversion="5">
+<robot generator="Robot 7.3.2 (Python 3.13.2 on win32)" generated="2026-01-19T15:38:33.982794" rpa="false" schemaversion="5">
 <suite id="s1" name="Login Template Test" source="D:\e-commerce-robot\tests\login_template_test.robot">
-<test id="s1-t1" name="Valid User Login" line="7">
-<kw name="Login Scenario" owner="login_keywords">
-<kw name="Login With Credentials" owner="login_keywords">
+<test id="s1-t1" name="Valid User Login" line="10">
+<kw name="Open Browser To Login Page" owner="browser_keywords" type="SETUP">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-01-19T02:49:18.768069" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<msg time="2026-01-19T15:38:34.320449" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-01-19T02:49:18.767847" elapsed="2.537135"/>
+<status status="PASS" start="2026-01-19T15:38:34.320271" elapsed="8.661168"/>
 </kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-01-19T15:38:42.981652" elapsed="0.032832"/>
+</kw>
+<status status="PASS" start="2026-01-19T15:38:34.319861" elapsed="8.694746"/>
+</kw>
+<kw name="Login Scenario" owner="login_keywords">
+<kw name="Login With Credentials" owner="login_keywords">
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-19T02:49:21.306809" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<msg time="2026-01-19T15:38:43.016376" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
 <arg>id=user-name</arg>
 <arg>${username}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-19T02:49:21.305743" elapsed="0.190902"/>
+<status status="PASS" start="2026-01-19T15:38:43.015596" elapsed="0.135799"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-19T02:49:21.497062" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
+<msg time="2026-01-19T15:38:43.152006" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
 <arg>id=password</arg>
 <arg>${password}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-19T02:49:21.496839" elapsed="0.146103"/>
+<status status="PASS" start="2026-01-19T15:38:43.151646" elapsed="0.070265"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-01-19T02:49:21.643268" level="INFO">Clicking button 'id=login-button'.</msg>
+<msg time="2026-01-19T15:38:43.222417" level="INFO">Clicking button 'id=login-button'.</msg>
 <arg>id=login-button</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-19T02:49:21.643101" elapsed="0.116902"/>
+<status status="PASS" start="2026-01-19T15:38:43.222153" elapsed="0.078792"/>
 </kw>
 <arg>${username}</arg>
 <arg>${password}</arg>
-<status status="PASS" start="2026-01-19T02:49:18.767151" elapsed="2.993011"/>
+<status status="PASS" start="2026-01-19T15:38:43.015375" elapsed="0.285726"/>
 </kw>
 <kw name="Run Keyword If" owner="BuiltIn">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>css=.inventory_list</arg>
 <arg>10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-01-19T02:49:21.760588" elapsed="0.054121"/>
+<status status="PASS" start="2026-01-19T15:38:43.301619" elapsed="0.151180"/>
 </kw>
 <arg>'${expected_result}' == 'success'</arg>
 <arg>SeleniumLibrary.Wait Until Element Is Visible</arg>
 <arg>css=.inventory_list</arg>
 <arg>10s</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2026-01-19T02:49:21.760318" elapsed="0.054477"/>
+<status status="PASS" start="2026-01-19T15:38:43.301284" elapsed="0.151655"/>
 </kw>
 <kw name="Run Keyword If" owner="BuiltIn">
 <kw name="Page Should Not Contain" owner="SeleniumLibrary">
-<msg time="2026-01-19T02:49:21.841715" level="INFO">Current page does not contain text 'Epic sadface'.</msg>
+<msg time="2026-01-19T15:38:43.474113" level="INFO">Current page does not contain text 'Epic sadface'.</msg>
 <arg>Epic sadface</arg>
 <doc>Verifies the current page does not contain ``text``.</doc>
-<status status="PASS" start="2026-01-19T02:49:21.815146" elapsed="0.026638"/>
+<status status="PASS" start="2026-01-19T15:38:43.453528" elapsed="0.020659"/>
 </kw>
 <arg>'${expected_result}' == 'success'</arg>
 <arg>Page Should Not Contain</arg>
 <arg>Epic sadface</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2026-01-19T02:49:21.814923" elapsed="0.026927"/>
+<status status="PASS" start="2026-01-19T15:38:43.453150" elapsed="0.021106"/>
 </kw>
 <kw name="Run Keyword If" owner="BuiltIn">
 <arg>'${expected_result}' == 'error'</arg>
@@ -68,52 +75,62 @@
 <arg>Epic sadface</arg>
 <arg>5s</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2026-01-19T02:49:21.841969" elapsed="0.000171"/>
-</kw>
-<kw name="Close Browser" owner="SeleniumLibrary">
-<doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-01-19T02:49:21.842218" elapsed="2.112744"/>
+<status status="PASS" start="2026-01-19T15:38:43.474393" elapsed="0.000230"/>
 </kw>
 <arg>standard_user</arg>
 <arg>secret_sauce</arg>
 <arg>success</arg>
-<status status="PASS" start="2026-01-19T02:49:18.766434" elapsed="5.188782"/>
+<status status="PASS" start="2026-01-19T15:38:43.015059" elapsed="0.459637"/>
 </kw>
-<status status="PASS" start="2026-01-19T02:49:18.765751" elapsed="5.190167"/>
+<kw name="Close Browser Session" owner="browser_keywords" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-01-19T15:38:43.475500" elapsed="2.116529"/>
+</kw>
+<status status="PASS" start="2026-01-19T15:38:43.475202" elapsed="2.116990"/>
+</kw>
+<status status="PASS" start="2026-01-19T15:38:34.319119" elapsed="11.273411"/>
 </test>
-<test id="s1-t2" name="Locked Out User Login" line="10">
-<kw name="Login Scenario" owner="login_keywords">
-<kw name="Login With Credentials" owner="login_keywords">
+<test id="s1-t2" name="Locked Out User Login" line="13">
+<kw name="Open Browser To Login Page" owner="browser_keywords" type="SETUP">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-01-19T02:49:23.958777" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<msg time="2026-01-19T15:38:45.594011" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-01-19T02:49:23.958488" elapsed="1.686310"/>
+<status status="PASS" start="2026-01-19T15:38:45.593866" elapsed="2.692314"/>
 </kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-01-19T15:38:48.286336" elapsed="0.032221"/>
+</kw>
+<status status="PASS" start="2026-01-19T15:38:45.593686" elapsed="2.724975"/>
+</kw>
+<kw name="Login Scenario" owner="login_keywords">
+<kw name="Login With Credentials" owner="login_keywords">
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-19T02:49:25.645151" level="INFO">Typing text 'locked_out_user' into text field 'id=user-name'.</msg>
+<msg time="2026-01-19T15:38:48.319896" level="INFO">Typing text 'locked_out_user' into text field 'id=user-name'.</msg>
 <arg>id=user-name</arg>
 <arg>${username}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-19T02:49:25.644958" elapsed="0.099204"/>
+<status status="PASS" start="2026-01-19T15:38:48.319489" elapsed="0.099374"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-19T02:49:25.744751" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
+<msg time="2026-01-19T15:38:48.419340" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
 <arg>id=password</arg>
 <arg>${password}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-19T02:49:25.744410" elapsed="0.062330"/>
+<status status="PASS" start="2026-01-19T15:38:48.419110" elapsed="0.118542"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-01-19T02:49:25.807125" level="INFO">Clicking button 'id=login-button'.</msg>
+<msg time="2026-01-19T15:38:48.538179" level="INFO">Clicking button 'id=login-button'.</msg>
 <arg>id=login-button</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-19T02:49:25.806927" elapsed="0.053920"/>
+<status status="PASS" start="2026-01-19T15:38:48.537898" elapsed="0.067123"/>
 </kw>
 <arg>${username}</arg>
 <arg>${password}</arg>
-<status status="PASS" start="2026-01-19T02:49:23.958036" elapsed="1.902946"/>
+<status status="PASS" start="2026-01-19T15:38:48.319289" elapsed="0.285870"/>
 </kw>
 <kw name="Run Keyword If" owner="BuiltIn">
 <arg>'${expected_result}' == 'success'</arg>
@@ -121,73 +138,83 @@
 <arg>css=.inventory_list</arg>
 <arg>10s</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2026-01-19T02:49:25.861160" elapsed="0.000250"/>
+<status status="PASS" start="2026-01-19T15:38:48.605336" elapsed="0.000249"/>
 </kw>
 <kw name="Run Keyword If" owner="BuiltIn">
 <arg>'${expected_result}' == 'success'</arg>
 <arg>Page Should Not Contain</arg>
 <arg>Epic sadface</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2026-01-19T02:49:25.861557" elapsed="0.000202"/>
+<status status="PASS" start="2026-01-19T15:38:48.605722" elapsed="0.000149"/>
 </kw>
 <kw name="Run Keyword If" owner="BuiltIn">
 <kw name="Wait Until Page Contains" owner="SeleniumLibrary">
 <arg>Epic sadface</arg>
 <arg>5s</arg>
 <doc>Waits until ``text`` appears on the current page.</doc>
-<status status="PASS" start="2026-01-19T02:49:25.862104" elapsed="0.008151"/>
+<status status="PASS" start="2026-01-19T15:38:48.606161" elapsed="0.010806"/>
 </kw>
 <arg>'${expected_result}' == 'error'</arg>
 <arg>Wait Until Page Contains</arg>
 <arg>Epic sadface</arg>
 <arg>5s</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2026-01-19T02:49:25.861897" elapsed="0.008518"/>
-</kw>
-<kw name="Close Browser" owner="SeleniumLibrary">
-<doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-01-19T02:49:25.870533" elapsed="2.117233"/>
+<status status="PASS" start="2026-01-19T15:38:48.605978" elapsed="0.011110"/>
 </kw>
 <arg>locked_out_user</arg>
 <arg>secret_sauce</arg>
 <arg>error</arg>
-<status status="PASS" start="2026-01-19T02:49:23.957425" elapsed="4.030448"/>
+<status status="PASS" start="2026-01-19T15:38:48.318968" elapsed="0.298207"/>
 </kw>
-<status status="PASS" start="2026-01-19T02:49:23.956583" elapsed="4.031569"/>
+<kw name="Close Browser Session" owner="browser_keywords" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-01-19T15:38:48.618037" elapsed="2.115773"/>
+</kw>
+<status status="PASS" start="2026-01-19T15:38:48.617658" elapsed="2.116402"/>
+</kw>
+<status status="PASS" start="2026-01-19T15:38:45.593357" elapsed="5.141274"/>
 </test>
-<test id="s1-t3" name="Wrong Password Login" line="13">
-<kw name="Login Scenario" owner="login_keywords">
-<kw name="Login With Credentials" owner="login_keywords">
+<test id="s1-t3" name="Wrong Password Login" line="16">
+<kw name="Open Browser To Login Page" owner="browser_keywords" type="SETUP">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-01-19T02:49:27.989660" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<msg time="2026-01-19T15:38:50.737434" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-01-19T02:49:27.989521" elapsed="2.643199"/>
+<status status="PASS" start="2026-01-19T15:38:50.737185" elapsed="2.048013"/>
 </kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-01-19T15:38:52.785364" elapsed="0.036898"/>
+</kw>
+<status status="PASS" start="2026-01-19T15:38:50.736829" elapsed="2.085621"/>
+</kw>
+<kw name="Login Scenario" owner="login_keywords">
+<kw name="Login With Credentials" owner="login_keywords">
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-19T02:49:30.633075" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<msg time="2026-01-19T15:38:52.825096" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
 <arg>id=user-name</arg>
 <arg>${username}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-19T02:49:30.632878" elapsed="0.078185"/>
+<status status="PASS" start="2026-01-19T15:38:52.824831" elapsed="0.108753"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-01-19T02:49:30.711500" level="INFO">Typing text 'wrong_password' into text field 'id=password'.</msg>
+<msg time="2026-01-19T15:38:52.934332" level="INFO">Typing text 'wrong_password' into text field 'id=password'.</msg>
 <arg>id=password</arg>
 <arg>${password}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-19T02:49:30.711228" elapsed="0.054787"/>
+<status status="PASS" start="2026-01-19T15:38:52.933871" elapsed="0.093817"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-01-19T02:49:30.766343" level="INFO">Clicking button 'id=login-button'.</msg>
+<msg time="2026-01-19T15:38:53.028525" level="INFO">Clicking button 'id=login-button'.</msg>
 <arg>id=login-button</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-01-19T02:49:30.766178" elapsed="0.059146"/>
+<status status="PASS" start="2026-01-19T15:38:53.028065" elapsed="0.072104"/>
 </kw>
 <arg>${username}</arg>
 <arg>${password}</arg>
-<status status="PASS" start="2026-01-19T02:49:27.989334" elapsed="2.836101"/>
+<status status="PASS" start="2026-01-19T15:38:52.823501" elapsed="0.276845"/>
 </kw>
 <kw name="Run Keyword If" owner="BuiltIn">
 <arg>'${expected_result}' == 'success'</arg>
@@ -195,41 +222,44 @@
 <arg>css=.inventory_list</arg>
 <arg>10s</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2026-01-19T02:49:30.825570" elapsed="0.000197"/>
+<status status="PASS" start="2026-01-19T15:38:53.100541" elapsed="0.000322"/>
 </kw>
 <kw name="Run Keyword If" owner="BuiltIn">
 <arg>'${expected_result}' == 'success'</arg>
 <arg>Page Should Not Contain</arg>
 <arg>Epic sadface</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2026-01-19T02:49:30.825859" elapsed="0.000130"/>
+<status status="PASS" start="2026-01-19T15:38:53.101037" elapsed="0.000221"/>
 </kw>
 <kw name="Run Keyword If" owner="BuiltIn">
 <kw name="Wait Until Page Contains" owner="SeleniumLibrary">
 <arg>Epic sadface</arg>
 <arg>5s</arg>
 <doc>Waits until ``text`` appears on the current page.</doc>
-<status status="PASS" start="2026-01-19T02:49:30.826197" elapsed="0.009063"/>
+<status status="PASS" start="2026-01-19T15:38:53.101587" elapsed="0.010005"/>
 </kw>
 <arg>'${expected_result}' == 'error'</arg>
 <arg>Wait Until Page Contains</arg>
 <arg>Epic sadface</arg>
 <arg>5s</arg>
 <doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
-<status status="PASS" start="2026-01-19T02:49:30.826069" elapsed="0.009280"/>
-</kw>
-<kw name="Close Browser" owner="SeleniumLibrary">
-<doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-01-19T02:49:30.835463" elapsed="2.119246"/>
+<status status="PASS" start="2026-01-19T15:38:53.101388" elapsed="0.010342"/>
 </kw>
 <arg>standard_user</arg>
 <arg>wrong_password</arg>
 <arg>error</arg>
-<status status="PASS" start="2026-01-19T02:49:27.989094" elapsed="4.965830"/>
+<status status="PASS" start="2026-01-19T15:38:52.823066" elapsed="0.288747"/>
 </kw>
-<status status="PASS" start="2026-01-19T02:49:27.988662" elapsed="4.966927"/>
+<kw name="Close Browser Session" owner="browser_keywords" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-01-19T15:38:53.112609" elapsed="2.129136"/>
+</kw>
+<status status="PASS" start="2026-01-19T15:38:53.112291" elapsed="2.129635"/>
+</kw>
+<status status="PASS" start="2026-01-19T15:38:50.736065" elapsed="4.506361"/>
 </test>
-<status status="PASS" start="2026-01-19T02:49:18.550980" elapsed="14.406646"/>
+<status status="PASS" start="2026-01-19T15:38:33.984002" elapsed="21.260200"/>
 </suite>
 <statistics>
 <total>
